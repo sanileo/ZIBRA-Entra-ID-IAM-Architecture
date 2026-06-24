@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sensitive files (don't commit)
+*.pem
+*.key
+*.env
+secrets.txt
+
+# Temporary files
+*.tmp
+*.log
