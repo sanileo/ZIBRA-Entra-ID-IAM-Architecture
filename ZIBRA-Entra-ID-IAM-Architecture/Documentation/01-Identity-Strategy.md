@@ -19,7 +19,7 @@ ZIBRA Inc. identity strategy is built on **attribute-based identity**. Every use
    - Mobile Phone: +1 201-555-XXXX
    - Usage Location: US
 3. Set temporary password (user changes on first login)
-4. Assign to `SG-Finance-AllEmployees` group (manual or dynamic)
+4. Assign to `SG-Finance-AllEmployees` group (manual or dynamic)![alt text](image-5.png)
 
 **Result**: User has Reader access to Finance resources automatically
 

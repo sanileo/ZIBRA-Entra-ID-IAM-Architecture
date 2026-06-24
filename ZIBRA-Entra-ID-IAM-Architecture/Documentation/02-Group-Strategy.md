@@ -17,6 +17,7 @@ Five groups map 1:1 to ZIBRA departments:
 | **SG-Security-AllEmployees** | 8 | Security team access | Auditor (read logs) |
 | **SG-Production-AllEmployees** | 45 | Production ops access | Reader on rg-production-prod-eus |
 | **SG-HR-AllEmployees** | 10 | HR team access | Reader on subscriptions |
+![alt text](image-6.png)
 
 ### Membership Assignment
 
